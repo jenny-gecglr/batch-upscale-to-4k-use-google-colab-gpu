@@ -189,7 +189,7 @@ No. A super-resolution model invents plausible detail. Check text, faces and fin
 
 ## Related repositories
 
-This skill is also part of the [ai-image-video-checks](https://github.com/jenny-gecglr/ai-image-video-checks) collection. It works on its own; the collection is not needed.
+This skill is also part of the [ai-image-video-checks-kit](https://github.com/jenny-gecglr/ai-image-video-checks-kit) kit. It works on its own; the kit is not needed.
 
 ## License
 
